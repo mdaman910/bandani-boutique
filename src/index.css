@@ -1,0 +1,226 @@
+/* ===============================
+   🌟 GLOBAL STYLES
+=============================== */
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #fff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+/* ===============================
+   ✨ ACTIVE NAV LINK STYLE
+=============================== */
+.active-nav-link {
+  background: linear-gradient(90deg, rgba(255, 182, 193, 0.15), rgba(255, 240, 245, 0.1));
+  color: #e91e63 !important; /* rose pink */
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  border-radius: 6px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ===============================
+   🪩 PLACEHOLDER IMAGE BOX
+=============================== */
+.placeholder-image {
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(180deg, #fff, #f8f9fa);
+  border: 2px dashed #f1f1f1;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-weight: 500;
+}
+
+/* ===============================
+   💎 NAVIGATION LINKS
+=============================== */
+
+/* Base nav link */
+.nav-link {
+  color: #f6f6f6 !important; /* visible on both light & dark backgrounds */
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #ffb6c1 !important; 
+}
+
+/* Underline animation */
+.nav-link:hover .nav-underline {
+  width: 100%;
+}
+
+/* Active link color */
+.nav-link.active {
+  color: #ffc0cb !important; /* pastel pink */
+}
+
+.nav-link.active .nav-underline {
+  width: 100%;
+}
+
+/* Smooth hover underline base */
+.nav-underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #ffb6c1; /* rose underline */
+  transition: width 0.3s ease;
+}
+
+/* ===============================
+   🧵 LOGO HOVER GLOW
+=============================== */
+.navbar:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 192, 203, 0.6);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Navbar hover blur */
+.navbar:hover {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  transition: all 0.4s ease-in-out;
+}
+
+/* ===============================
+   📱 SMALL SCREEN TWEAKS
+=============================== */
+@media (max-width: 991px) {
+  .placeholder-image {
+    height: 160px;
+  }
+
+  .navbar-collapse {
+    background: rgba(15, 15, 20, 0.9);
+    border-radius: 12px;
+    padding: 14px;
+  }
+
+  .nav-link {
+    color: #ffe4ec !important; /* soft cream-pink for mobile */
+    padding: 10px 0;
+  }
+
+  .nav-link:hover {
+    color: #ffb6c1 !important;
+  }
+}
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+nav.navbar {
+  background-clip: padding-box;
+  -webkit-background-clip: padding-box;
+}
+/* Navbar link underline animation */
+.nav-link {
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-link .nav-underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #ffb6c1, #ffc8dd);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover .nav-underline {
+  width: 100%;
+}
+
+/* Active link glow */
+.active-link {
+  color: #ffb6c1 !important;
+  text-shadow: 0 0 8px rgba(255, 182, 193, 0.7);
+}
+
+.active-link .nav-underline {
+  width: 100%;
+}
+
+/* Mobile dropdown fix */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background: rgba(30, 30, 40, 0.95);
+    backdrop-filter: blur(20px);
+    border-radius: 0 0 15px 15px;
+    padding: 10px 0;
+  }
+  .nav-item {
+    text-align: center;
+    margin: 10px 0;
+  }
+}
+/* Navbar link underline animation */
+.nav-link {
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-link .nav-underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #ffb6c1, #ffc8dd);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover .nav-underline {
+  width: 100%;
+}
+
+/* Active link glow */
+.active-link {
+  color: #ffb6c1 !important;
+  text-shadow: 0 0 8px rgba(255, 182, 193, 0.7);
+}
+
+.active-link .nav-underline {
+  width: 100%;
+}
+
+/* Mobile dropdown style */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background: rgba(30, 30, 40, 0.95);
+    border-radius: 0 0 15px 15px;
+    padding: 10px 0;
+  }
+  .nav-item {
+    text-align: center;
+    margin: 10px 0;
+  }
+}
+
+
